@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Polyclinique Biosso | Établissement Privé de Santé de Référence à Godomey, Bénin</title>
-  <meta name="description" content="Polyclinique Biosso à Godomey Houèdonou (Abomey-Calavi, Bénin). Plus de 20 ans d'expertise au service de votre santé. Urgences 24h/24, Scanner 64 barrettes, PMA/FIV, chirurgie, cardiothoracique, maternité.">
+  <meta name="description" content="Polyclinique Biosso à Godomey Houèdonou (Abomey-Calavi, Bénin). Fondée en 2000 par le Dr Eusèbe Adononsi. Urgences 24h/24, Scanner 64 barrettes, PMA/FIV, chirurgie, cardiothoracique, maternité.">
   <meta name="keywords" content="Polyclinique Biosso, clinique Godomey, Dr Eusèbe Adononsi, hôpital Abomey-Calavi, scanner 64 barrettes Bénin, PMA FIV Bénin, urgences 24h/24 Godomey, cardiologie, pédiatrie, gynécologie">
   <meta name="theme-color" content="#1B5E20">
 
-  <!-- Favicon SVG -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%231B5E20'/><path d='M50 22v56M22 50h56' stroke='%23ffffff' stroke-width='14' stroke-linecap='round'/><circle cx='50' cy='50' r='10' fill='%23E6A817'/></svg>">
+  <!-- Favicon SVG avec le logo officiel Biosso -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%231B5E20'/><circle cx='50' cy='50' r='38' fill='%23ffffff'/><text x='50' y='58' font-family='Arial Black, sans-serif' font-size='22' font-weight='900' fill='%231B5E20' text-anchor='middle'>B</text><path d='M50 20v14M43 27h14' stroke='%23E6A817' stroke-width='4' stroke-linecap='round'/></svg>">
 
   <!-- Google Fonts : Manrope + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,17 +18,19 @@
 
   <style>
     /* ==========================================================================
-       DESIGN SYSTEM INSPIRÉ DE B-WELL (ADAPTÉ À L'AUTHENTICITÉ BIOSSO)
+       DESIGN SYSTEM INSPIRÉ DE B-WELL & ADAPTÉ À L'IDENTITÉ BIOSSO
        ========================================================================== */
     :root {
       --c-primary: #1B5E20;         /* Vert profond institutionnel Biosso */
-      --c-primary-light: #2E7D32;   /* Vert médical Biosso (#2e7d32 officiel) */
-      --c-primary-soft: #EBF5ED;    /* Fond doux vert sauge */
+      --c-primary-light: #2E7D32;   /* Vert médical Biosso (#2E7D32 officiel) */
+      --c-primary-soft: #EBF5ED;    /* Fond vert sauge doux */
       --c-primary-tint: #F3FAF5;    /* Teinte ultra douce */
       
       --c-accent: #E6A817;          /* Ocre / Doré chaleureux */
       --c-accent-light: #FEF7E6;    /* Fond doré pastel */
       --c-accent-dark: #C68A08;
+
+      --c-red-cross: #D32F2F;       /* Rouge médical des croix du logo */
 
       --c-bg: #FFFFFF;              /* Blanc pur B-Well */
       --c-bg-subtle: #F7FAF8;       /* Fond doux */
@@ -39,7 +41,7 @@
       --c-text-muted: #556B5D;      /* Texte secondaire net */
       --c-text-light: #899E91;
       
-      --c-border: rgba(27, 94, 32, 0.1);
+      --c-border: rgba(27, 94, 32, 0.12);
       --c-border-subtle: #E6EDE8;
 
       --font-main: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -61,7 +63,7 @@
       --transition-smooth: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 
       --container: 1280px;
-      --header-height: 86px;
+      --header-height: 90px;
     }
 
     /* Reset & Base */
@@ -142,7 +144,7 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 6px 14px;
+      padding: 8px 16px;
       background-color: var(--c-primary-soft);
       color: var(--c-primary);
       border-radius: var(--radius-pill);
@@ -151,6 +153,7 @@
       font-weight: 700;
       letter-spacing: 0.02em;
       margin-bottom: 16px;
+      border: 1px solid rgba(46, 125, 50, 0.15);
     }
 
     .sub-title-icon {
@@ -164,6 +167,7 @@
     .sub-title.gold {
       background-color: var(--c-accent-light);
       color: var(--c-accent-dark);
+      border-color: rgba(230, 168, 23, 0.25);
     }
 
     .sub-title.gold .sub-title-icon {
@@ -200,7 +204,7 @@
       align-items: center;
       justify-content: center;
       gap: 12px;
-      padding: 12px 24px;
+      padding: 13px 26px;
       border-radius: var(--radius-pill);
       font-family: var(--font-main);
       font-size: 0.98rem;
@@ -213,6 +217,7 @@
     .btn-primary {
       background-color: var(--c-primary-light);
       color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(46, 125, 50, 0.2);
     }
 
     .btn-primary:hover {
@@ -223,7 +228,7 @@
     }
 
     .btn-secondary {
-      background-color: transparent;
+      background-color: #FFFFFF;
       color: var(--c-text);
       border: 1.5px solid var(--c-border-subtle);
     }
@@ -274,15 +279,15 @@
     }
 
     /* ==========================================================================
-       HEADER & NAVIGATION (B-WELL + BIOSSO)
+       HEADER & NAVIGATION AVEC LOGO OFFICIEL
        ========================================================================== */
     .header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background-color: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--c-border-subtle);
       transition: all var(--transition-base);
     }
@@ -301,29 +306,30 @@
     .nav-left {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 18px;
     }
 
     .brand-logo {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
     }
 
-    .brand-emblem {
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, var(--c-primary-light), var(--c-primary));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #FFFFFF;
-      box-shadow: 0 4px 12px rgba(46, 125, 50, 0.25);
+    /* Emblème SVG Officiel Biosso */
+    .brand-logo-svg {
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 8px rgba(27, 94, 32, 0.18));
+      transition: transform var(--transition-base);
+    }
+
+    .brand-logo:hover .brand-logo-svg {
+      transform: scale(1.05);
     }
 
     .brand-name {
-      font-size: 1.32rem;
+      font-size: 1.35rem;
       font-weight: 800;
       color: var(--c-primary);
       line-height: 1.1;
@@ -348,19 +354,25 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       font-weight: 700;
-      color: var(--c-text);
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background-color: var(--c-primary-soft);
+      color: var(--c-primary);
+      transition: all var(--transition-fast);
+      border: 1px solid rgba(46, 125, 50, 0.15);
     }
 
     .nav-phone:hover {
-      color: var(--c-primary-light);
+      background-color: var(--c-primary-light);
+      color: #FFFFFF;
     }
 
     .nav-menu {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 26px;
     }
 
     .nav-link {
@@ -427,48 +439,58 @@
     }
 
     /* ==========================================================================
-       HERO SECTION (STRUCTURE EXACTE B-WELL)
+       HERO SECTION (CADRAGE PARFAIT & HAUTE FIDÉLITÉ)
        ========================================================================== */
     .hero {
-      padding-top: 40px;
+      padding-top: 36px;
       padding-bottom: 60px;
-      background: var(--c-bg);
+      background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFA 100%);
+      position: relative;
+      overflow: hidden;
     }
 
     .hero-head {
-      display: flex;
-      justify-content: space-between;
+      display: grid;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 48px;
       align-items: flex-end;
-      gap: 40px;
-      margin-bottom: 40px;
+      margin-bottom: 36px;
     }
 
     .hero-title {
-      font-size: clamp(2.4rem, 4.8vw, 4.2rem);
+      font-size: clamp(2.4rem, 4.4vw, 4.1rem);
       font-weight: 800;
       color: var(--c-text);
-      max-width: 720px;
       line-height: 1.08;
       letter-spacing: -0.04em;
     }
 
     .hero-title .highlight {
       color: var(--c-primary-light);
+      position: relative;
+      display: inline-block;
     }
 
     .hero-data {
-      max-width: 440px;
       display: flex;
       flex-direction: column;
-      gap: 22px;
+      gap: 20px;
     }
 
     .hero-text {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       line-height: 1.7;
       color: var(--c-text-muted);
     }
 
+    .hero-actions-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Visuel Principal Héro avec Overlay Badges */
     .hero-image-wrap {
       position: relative;
       border-radius: var(--radius-xl);
@@ -479,9 +501,68 @@
 
     .hero-image {
       width: 100%;
-      height: clamp(380px, 50vw, 580px);
+      height: clamp(380px, 48vw, 560px);
       object-fit: cover;
       object-position: center 25%;
+    }
+
+    /* Floating Badges sur l'image Héro */
+    .hero-floating-badge {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: var(--radius-md);
+      padding: 14px 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      z-index: 2;
+      animation: floatBadge 4s ease-in-out infinite alternate;
+    }
+
+    .badge-top-right {
+      top: 24px;
+      right: 24px;
+    }
+
+    .badge-bottom-left {
+      bottom: 24px;
+      left: 24px;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes floatBadge {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-8px); }
+    }
+
+    .badge-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--c-primary-soft);
+      color: var(--c-primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .badge-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--c-text);
+      line-height: 1.2;
+    }
+
+    .badge-subtitle {
+      font-size: 0.82rem;
+      color: var(--c-text-muted);
+      font-weight: 600;
     }
 
     /* 3 Action Blocks B-Well */
@@ -495,7 +576,7 @@
     .hero-block {
       background-color: var(--c-card-bg);
       border-radius: var(--radius-lg);
-      padding: 30px 28px;
+      padding: 28px 26px;
       transition: all var(--transition-base);
       display: flex;
       flex-direction: column;
@@ -511,10 +592,10 @@
     }
 
     .hero-info-title {
-      font-size: 1.32rem;
+      font-size: 1.28rem;
       font-weight: 800;
       color: var(--c-text);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .hero-inner {
@@ -522,18 +603,18 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 16px;
-      margin-top: 16px;
+      margin-top: 14px;
     }
 
     .hero-info {
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       color: var(--c-text-muted);
       line-height: 1.55;
     }
 
     .hero-arrow {
-      width: 44px;
-      height: 44px;
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
       background-color: #FFFFFF;
       display: flex;
@@ -549,6 +630,46 @@
       background-color: var(--c-primary-light);
       color: #FFFFFF;
       transform: rotate(-45deg);
+    }
+
+    /* ==========================================================================
+       MARQUEE TICKER DÉFILANT (SIGNATURE BIOSSO POLES & SPECIALITES)
+       ========================================================================== */
+    .marquee-strip {
+      background: var(--c-primary);
+      color: #FFFFFF;
+      padding: 16px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+    }
+
+    .marquee-track {
+      display: inline-flex;
+      gap: 40px;
+      animation: marqueeScroll 24s linear infinite;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--font-display);
+      font-size: 1.02rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      opacity: 0.95;
+    }
+
+    .marquee-bullet {
+      color: var(--c-accent);
+      font-size: 1.2rem;
     }
 
     /* ==========================================================================
@@ -1411,8 +1532,8 @@
     /* Responsive */
     @media (max-width: 1024px) {
       .hero-head {
-        flex-direction: column;
-        align-items: flex-start;
+        grid-template-columns: 1fr;
+        gap: 28px;
       }
       .hero-cards-row {
         grid-template-columns: 1fr;
@@ -1456,6 +1577,9 @@
       .mobile-btn {
         display: flex;
       }
+      .hero-floating-badge {
+        display: none;
+      }
       .featured-services-grid {
         grid-template-columns: 1fr;
       }
@@ -1486,18 +1610,75 @@
 <body>
 
   <!-- ==========================================================================
-       HEADER & NAVIGATION (B-WELL STYLE AVEC IDENTITÉ BIOSSO)
+       HEADER & NAVIGATION AVEC LOGO OFFICIEL POLYCLINIQUE BIOSSO
        ========================================================================== -->
   <header class="header" id="header">
     <div class="container navbar">
-      <!-- Gauche : Logo + Séparateur + Tél Urgence 24/7 -->
+      <!-- Gauche : Logo Officiel Biosso + Séparateur + Tél Urgences 24/7 -->
       <div class="nav-left">
         <a href="#" class="brand-logo" aria-label="Accueil Polyclinique Biosso">
-          <div class="brand-emblem">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
-            </svg>
-          </div>
+          <!-- Reproduction Vectorielle SVG Haute Fidélité du Logo Officiel -->
+          <svg class="brand-logo-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="logoShadow" x="-10%" y="-10%" width="120%" height="120%">
+                <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.15"/>
+              </filter>
+            </defs>
+            <!-- Badge Shield Vert Extérieur -->
+            <path d="M70 120 C70 60, 330 60, 330 120 C350 240, 270 340, 200 370 C130 340, 50 240, 70 120 Z" fill="#1B5E20" filter="url(#logoShadow)"/>
+            <!-- Arc Blanc Central -->
+            <path d="M86 130 C86 85, 314 85, 314 130 C330 230, 260 320, 200 345 C140 320, 70 230, 86 130 Z" fill="#FFFFFF"/>
+            
+            <!-- Texte Arc Courbé : POLYCLINIQUE -->
+            <path id="polyPath" d="M 105 125 A 110 110 0 0 1 295 125" fill="none"/>
+            <text font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="25" font-weight="900" fill="#1B5E20" letter-spacing="3">
+              <textPath href="#polyPath" startOffset="50%" text-anchor="middle">POLYCLINIQUE</textPath>
+            </text>
+
+            <!-- Texte Principal : BIOSSO -->
+            <!-- B -->
+            <text x="96" y="210" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="62" font-weight="900" fill="#1B5E20">B</text>
+            
+            <!-- I (Seringue Médicale Stylisée) -->
+            <g transform="translate(145, 155)">
+              <!-- Piston -->
+              <rect x="7" y="0" width="4" height="12" fill="#556B5D"/>
+              <rect x="3" y="0" width="12" height="3" fill="#1B5E20" rx="1"/>
+              <!-- Corps seringue -->
+              <rect x="4" y="12" width="10" height="34" rx="2" fill="#E8F5E9" stroke="#1B5E20" stroke-width="2"/>
+              <!-- Graduations -->
+              <line x1="7" y1="18" x2="11" y2="18" stroke="#1B5E20" stroke-width="1.5"/>
+              <line x1="7" y1="24" x2="11" y2="24" stroke="#1B5E20" stroke-width="1.5"/>
+              <line x1="7" y1="30" x2="11" y2="30" stroke="#1B5E20" stroke-width="1.5"/>
+              <line x1="7" y1="36" x2="11" y2="36" stroke="#1B5E20" stroke-width="1.5"/>
+              <!-- Embout & Aiguille -->
+              <polygon points="6,46 12,46 9,50" fill="#1B5E20"/>
+              <line x1="9" y1="50" x2="9" y2="58" stroke="#899E91" stroke-width="1.5"/>
+            </g>
+
+            <!-- OSSO -->
+            <text x="168" y="210" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="62" font-weight="900" fill="#1B5E20">OSSO</text>
+
+            <!-- Croix Rouge Gauche -->
+            <path d="M 112 216 h 14 v 10 h -14 v 14 h -10 v -14 h -14 v -10 h 14 v -14 h 10 z" fill="#D32F2F"/>
+            <!-- Bannière Noire GODOMEY -->
+            <text x="200" y="234" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="20" font-weight="900" fill="#111E15" text-anchor="middle" letter-spacing="4">GODOMEY</text>
+            <!-- Croix Rouge Droite -->
+            <path d="M 288 216 h 14 v 10 h -14 v 14 h -10 v -14 h -14 v -10 h 14 v -14 h 10 z" fill="#D32F2F"/>
+
+            <!-- Emblème Bas : Mains & Cœur Stéthoscope -->
+            <g transform="translate(145, 245)">
+              <!-- Cœur Rouge -->
+              <path d="M55 20 C55 8, 38 0, 27 12 C16 0, 0 8, 0 20 C0 35, 27 52, 27 52 C27 52, 55 35, 55 20 Z" fill="#D32F2F" transform="translate(28, 0) scale(0.9)"/>
+              <!-- Silhouette Mère/Enfant -->
+              <circle cx="53" cy="22" r="14" fill="#37474F" opacity="0.85"/>
+              <circle cx="53" cy="22" r="11" fill="#FFFFFF"/>
+              <!-- Stéthoscope & Mains -->
+              <path d="M 18 55 C 18 80, 88 80, 88 55" stroke="#37474F" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <circle cx="53" cy="38" r="6" fill="#B0BEC5" stroke="#37474F" stroke-width="2"/>
+            </g>
+          </svg>
+
           <div>
             <div class="brand-name">Polyclinique Biosso</div>
             <div class="brand-tag">Godomey Houèdonou · Bénin</div>
@@ -1505,7 +1686,7 @@
         </a>
         <div class="nav-divider"></div>
         <a href="tel:+2290162430000" class="nav-phone" aria-label="Appeler la polyclinique 24h/24">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
           +229 01 62 43 00 00
         </a>
       </div>
@@ -1550,71 +1731,107 @@
 
   <main>
     <!-- ==========================================================================
-         HERO SECTION (STRUCTURE EXACTE B-WELL)
+         HERO SECTION (CADRAGE PARFAIT B-WELL STYLE)
          ========================================================================== -->
     <section id="accueil" class="hero">
       <div class="container">
-        <!-- En-tête Héro divisé B-Well -->
+        <!-- En-tête Héro divisé en 2 colonnes avec cadrage précis -->
         <div class="hero-head reveal">
-          <h1 class="hero-title">
-            Pour une santé <span class="highlight">sans compromis</span>, nous sommes à vos côtés.
-          </h1>
+          <div>
+            <div class="sub-title">
+              <span class="sub-title-icon">
+                <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+              </span>
+              Établissement Privé de Santé de Référence · Godomey
+            </div>
+            <h1 class="hero-title">
+              Pour une santé <span class="highlight">sans compromis</span>, nous sommes à vos côtés.
+            </h1>
+          </div>
+
           <div class="hero-data">
             <p class="hero-text">
-              Fondée en 2000 par le <strong>Dr Eusèbe Adononsi</strong>, la <strong>Polyclinique Biosso</strong> conjugue plus de 20 ans d'excellence médicale, plateau technique de pointe et prise en charge humaine 24h/24 et 7j/7 à Godomey Houèdonou.
+              Fondée en 2000 par le <strong>Dr Eusèbe Adononsi</strong>, médecin gynécologue-obstétricien, la <strong>Polyclinique Biosso</strong> mobilise 200 collaborateurs et un plateau technique de pointe 24h/24 et 7j/7 pour votre bien-être.
             </p>
-            <a href="#services" class="btn-with-arrow">
-              <span>Découvrir notre offre de soins</span>
-              <div class="btn-arrow-circle">
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </div>
-            </a>
+            <div class="hero-actions-group">
+              <a href="#rendez-vous" class="btn btn-primary">
+                Prendre Rendez-vous
+              </a>
+              <a href="#services" class="btn-with-arrow">
+                <span>Nos 30 spécialités</span>
+                <div class="btn-arrow-circle">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </div>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- Grand Visuel Panoramique B-Well -->
+        <!-- Grand Visuel Panoramique B-Well avec Badges Flottants -->
         <div class="hero-image-wrap reveal">
           <img class="hero-image" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600&auto=format&fit=crop&q=80" alt="Équipe soignante Polyclinique Biosso" loading="eager">
+
+          <!-- Badge Flottant Haut-Droit : Urgences 24/7 -->
+          <div class="hero-floating-badge badge-top-right">
+            <div class="badge-icon-box">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <div class="badge-title">Urgences & Soins 24h/24</div>
+              <div class="badge-subtitle">Permanence médicale 7j/7</div>
+            </div>
+          </div>
+
+          <!-- Badge Flottant Bas-Gauche : Expérience & Direction -->
+          <div class="hero-floating-badge badge-bottom-left">
+            <div class="badge-icon-box" style="background-color: var(--c-accent-light); color: var(--c-accent-dark);">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+            </div>
+            <div>
+              <div class="badge-title">+20 Ans d'Excellence</div>
+              <div class="badge-subtitle">Fondé par Dr Eusèbe Adononsi</div>
+            </div>
+          </div>
         </div>
 
-        <!-- 3 Blocs d'action B-Well -->
+        <!-- 3 Blocs d'action B-Well parfaitement cadrés -->
         <div class="hero-cards-row reveal">
-          <!-- Bloc 1 : Plateau Technologique & Scanner -->
+          <!-- Bloc 1 : Plateau Technologique & Scanner 64 -->
           <a href="#services" class="hero-block">
             <div>
               <div class="sub-title" style="margin-bottom: 10px;">Plateau Technique</div>
               <h3 class="hero-info-title">Scanner 64 Barrettes & Imagerie</h3>
             </div>
             <div class="hero-inner">
-              <p class="hero-info">Imagerie haute définition, radiologie numérique et laboratoire automatisé sur place.</p>
+              <p class="hero-info">Imagerie haute définition, radiologie numérique et laboratoire d'analyses biomédicales automatisé.</p>
               <div class="hero-arrow">
                 <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </div>
             </div>
           </a>
 
-          <!-- Bloc 2 : PMA & Maternité -->
+          <!-- Bloc 2 : PMA & FIV Mère-Enfant -->
           <a href="#services" class="hero-block">
             <div>
               <div class="sub-title gold" style="margin-bottom: 10px;">Parentalité & Mère-Enfant</div>
               <h3 class="hero-info-title">PMA, FIV & Maternité</h3>
             </div>
             <div class="hero-inner">
-              <p class="hero-info">Procréation Médicalement Assistée, fécondation in vitro et suivi bienveillant de la grossesse.</p>
+              <p class="hero-info">Procréation Médicalement Assistée, fécondation in vitro et suivi obstétrical bienveillant de la grossesse.</p>
               <div class="hero-arrow">
                 <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </div>
             </div>
           </a>
 
-          <!-- Bloc 3 : Urgences 24/7 & Blocs -->
+          <!-- Bloc 3 : Hospitalisation & Blocs 24/7 -->
           <a href="#rendez-vous" class="hero-block">
             <div>
               <div class="sub-title" style="margin-bottom: 10px;">Urgences 24h/24 · 7j/7</div>
-              <h3 class="hero-info-title">Permanence & Hospitalisation</h3>
+              <h3 class="hero-info-title">Hospitalisation & Blocs</h3>
             </div>
             <div class="hero-inner">
-              <p class="hero-info">45 lits d'hospitalisation tout confort et blocs opératoires aux normes internationales.</p>
+              <p class="hero-info">45 lits d'hospitalisation tout confort, chambres climatisées et blocs opératoires aux normes internationales.</p>
               <div class="hero-arrow">
                 <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </div>
@@ -1623,6 +1840,34 @@
         </div>
       </div>
     </section>
+
+    <!-- ==========================================================================
+         BANDEAU DÉFILANT SIGNATURE (MARQUEE DES PÔLES PHARES DE LA CLINIQUE)
+         ========================================================================== -->
+    <div class="marquee-strip">
+      <div class="marquee-track">
+        <div class="marquee-item"><span>Cardiothoracique</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Neurochirurgie</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Scanner 64 Barrettes</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Chirurgie Viscérale</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>PMA & Fécondation In Vitro (FIV)</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Gynécologie - Obstétrique</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Pédiatrie & Néonatalogie</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Analyses Biomédicales 24/7</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Permanence des Soins 24h/24</span><span class="marquee-bullet">✦</span></div>
+        
+        <!-- Duplication pour boucle infinie fluide -->
+        <div class="marquee-item"><span>Cardiothoracique</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Neurochirurgie</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Scanner 64 Barrettes</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Chirurgie Viscérale</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>PMA & Fécondation In Vitro (FIV)</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Gynécologie - Obstétrique</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Pédiatrie & Néonatalogie</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Analyses Biomédicales 24/7</span><span class="marquee-bullet">✦</span></div>
+        <div class="marquee-item"><span>Permanence des Soins 24h/24</span><span class="marquee-bullet">✦</span></div>
+      </div>
+    </div>
 
     <!-- ==========================================================================
          OFFRE DE SOINS & SPÉCIALITÉS (DOUBLE COLONNE B-WELL)
@@ -2220,9 +2465,11 @@
         <!-- Col 1 : Présentation Officielle -->
         <div class="footer-brand">
           <div class="brand-logo" style="margin-bottom: 8px;">
-            <div class="brand-emblem" style="background: var(--c-primary-light);">
-              <svg width="22" height="22" fill="none" stroke="#FFFFFF" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
-            </div>
+            <svg class="brand-logo-svg" style="width: 44px; height: 44px;" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M70 120 C70 60, 330 60, 330 120 C350 240, 270 340, 200 370 C130 340, 50 240, 70 120 Z" fill="#2E7D32"/>
+              <path d="M86 130 C86 85, 314 85, 314 130 C330 230, 260 320, 200 345 C140 320, 70 230, 86 130 Z" fill="#FFFFFF"/>
+              <text x="200" y="210" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="64" font-weight="900" fill="#1B5E20" text-anchor="middle">BIOSSO</text>
+            </svg>
             <div class="brand-name">Polyclinique Biosso</div>
           </div>
           <p class="footer-desc">
